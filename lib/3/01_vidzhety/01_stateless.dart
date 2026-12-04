@@ -6,7 +6,7 @@ void main() => runApp(const MaterialApp(home: PrimerStateless()));
 class Privetstvie extends StatelessWidget {
   const Privetstvie({super.key, required this.name});
 
-  final String name;
+  final String? name;
 
   @override
   Widget build(BuildContext context) =>

@@ -1,4 +1,5 @@
 import 'package:flutter/material.dart';
+import 'package:google_fonts/google_fonts.dart';
 
 void main() => runApp(const MaterialApp(home: Schetchik()));
 
@@ -26,9 +27,9 @@ class _SchetchikState extends State<Schetchik> {
         mainAxisSize: MainAxisSize.min,
         children: [
           const Text('Количество нажатий:'),
-          Text('$count', style: Theme.of(context).textTheme.displayMedium),
+          Text('$count', style: GoogleFonts.lato()),
           const SizedBox(height: 16),
-          FilledButton(onPressed: increment, child: const Text('Увеличить')),
+          FilledButton(onPressed: increment, child: Text('Увеличить', style: GoogleFonts.oswald())),
         ],
       ),
     ),

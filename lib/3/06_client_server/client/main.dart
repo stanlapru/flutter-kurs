@@ -14,7 +14,7 @@ class ServerLessonApp extends StatelessWidget {
   @override
   Widget build(BuildContext context) => MaterialApp(
     debugShowCheckedModeBanner: false,
-    title: 'Задачи с сервером',
+    title: 'Задачи',
     theme: ThemeData(
       colorScheme: ColorScheme.fromSeed(seedColor: Colors.indigo),
     ),
@@ -218,7 +218,7 @@ class _ServerHomeState extends State<ServerHome> {
   @override
   Widget build(BuildContext context) => Scaffold(
     appBar: AppBar(
-      title: const Text('Задачи с сервером'),
+      title: const Text('Задачи'),
       actions: [
         if (screen == Screen.tasks) ...[
           IconButton(
@@ -268,7 +268,7 @@ class _ServerHomeState extends State<ServerHome> {
         ),
         const SizedBox(height: 8),
         const Text(
-          'Сначала запустите учебный Python-сервер. Для регистрации придумайте имя и пароль.',
+          'Для регистрации придумайте имя и пароль.',
         ),
         const SizedBox(height: 20),
         messageView(),

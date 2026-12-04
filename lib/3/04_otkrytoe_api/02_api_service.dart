@@ -10,7 +10,7 @@ class ApiService {
   final http.Client client;
 
   Future<Post> loadPost() async {
-    final uri = Uri.https('jsonplaceholder.typicode.com', '/posts/1');
+    final uri = Uri.https('jsonplaceholder.typicode.com', '/posts/2');
     final response = await client.get(uri).timeout(const Duration(seconds: 10));
     if (response.statusCode != 200) {
       throw Exception('Сервер ответил с кодом ${response.statusCode}');
