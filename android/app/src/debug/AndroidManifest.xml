@@ -4,4 +4,6 @@
          to allow setting breakpoints, to provide hot reload, etc.
     -->
     <uses-permission android:name="android.permission.INTERNET"/>
+    <!-- Для учебного Python-сервера по HTTP в отладочной сборке. -->
+    <application android:usesCleartextTraffic="true" />
 </manifest>

@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="590" viewBox="0 0 1000 590" role="img" aria-labelledby="title desc">
+  <title id="title">Схемы занятия: состояние, JSON и сохранение</title>
+  <desc id="desc">Нажатие вызывает setState и обновляет экран. Запрос к API получает JSON и преобразует его в объект. Модель задач сохраняется как JSON в локальное хранилище и восстанавливается после запуска.</desc>
+  <defs>
+    <marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M 0 0 L 10 5 L 0 10 z" fill="#526079"/></marker>
+  </defs>
+  <rect width="1000" height="590" rx="24" fill="#f5f7fc"/>
+  <g font-family="Arial, sans-serif" fill="#1d2940">
+    <text x="38" y="46" font-size="25" font-weight="bold">Три основных потока данных</text>
+    <text x="38" y="91" font-size="20" font-weight="bold">1. Событие меняет состояние</text>
+    <g fill="#dfe8ff"><rect x="38" y="108" width="205" height="65" rx="14"/><rect x="285" y="108" width="205" height="65" rx="14"/><rect x="532" y="108" width="205" height="65" rx="14"/><rect x="779" y="108" width="183" height="65" rx="14"/></g>
+    <g font-size="17" text-anchor="middle"><text x="140" y="147">Нажатие</text><text x="388" y="147">Обработчик</text><text x="634" y="147">setState</text><text x="870" y="147">Новый UI</text></g>
+    <text x="38" y="224" font-size="20" font-weight="bold">2. Сервер возвращает JSON</text>
+    <g fill="#dcf3ec"><rect x="38" y="240" width="205" height="65" rx="14"/><rect x="285" y="240" width="205" height="65" rx="14"/><rect x="532" y="240" width="205" height="65" rx="14"/><rect x="779" y="240" width="183" height="65" rx="14"/></g>
+    <g font-size="17" text-anchor="middle"><text x="140" y="279">HTTP GET</text><text x="388" y="279">JSON-текст</text><text x="634" y="279">jsonDecode</text><text x="870" y="279">Объект Dart</text></g>
+    <text x="38" y="357" font-size="20" font-weight="bold">3. Данные сохраняются на устройстве</text>
+    <g fill="#fff0d6"><rect x="38" y="375" width="205" height="65" rx="14"/><rect x="285" y="375" width="205" height="65" rx="14"/><rect x="532" y="375" width="205" height="65" rx="14"/><rect x="779" y="375" width="183" height="65" rx="14"/></g>
+    <g font-size="17" text-anchor="middle"><text x="140" y="413">Список задач</text><text x="388" y="413">toJson</text><text x="634" y="413">jsonEncode</text><text x="870" y="404">Локальное</text><text x="870" y="426">хранилище</text></g>
+    <text x="38" y="505" font-size="18">При следующем запуске: хранилище → jsonDecode → fromJson → экран</text>
+    <text x="38" y="547" font-size="15" fill="#526079">Значения передаются вниз; действия возвращаются к владельцу состояния через обработчики.</text>
+  </g>
+  <g stroke="#526079" stroke-width="2.5" marker-end="url(#arrow)">
+    <path d="M 250 140 H 277"/><path d="M 497 140 H 524"/><path d="M 744 140 H 771"/>
+    <path d="M 250 272 H 277"/><path d="M 497 272 H 524"/><path d="M 744 272 H 771"/>
+    <path d="M 250 407 H 277"/><path d="M 497 407 H 524"/><path d="M 744 407 H 771"/>
+  </g>
+</svg>
